@@ -183,7 +183,7 @@ set_environment() {
 		export KERNCONF="LAPTOP"
 		MODULES="acpi/acpi_ibm acpi/acpi_video acpi/acpi_wmi backlight cuse fusefs hid/hms hid/hidmap \
 			i2c/controllers/ichsmb i2c/smbus i2c/iic i2c/iicbb i2c/iicbus iwn iwnfw/iwn6000g2a lindebugfs \
-			linuxkpi linuxkpi_video nullfs pseudofs udf unionfs"
+			linuxkpi linuxkpi_video nullfs pseudofs sound/driver/uaudio udf unionfs"
 		;;
 	*Core\(TM\)2*)
 		export CPUTYPE="core2"
