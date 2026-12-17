@@ -35,7 +35,7 @@ alias mv='mv -v'
 alias rm='rm -rv'
 alias df='df -h'
 alias du='du -shA'
-alias lscpu='sysctl -n hw.model'
+alias lscpu='echo "$(sysctl -n hw.model) $(sysctl -n hw.ncpu) Cores"'
 alias top='top -Szs1'
 alias iotop='top -Szs1 -m io'
 alias psl='ps auxww'
@@ -43,7 +43,7 @@ alias pss='ps -A -o pid,args'
 alias pst='pstree -g3'
 alias kldstat='kldstat -h'
 alias eject='cdcontrol eject cd0'
-alias pwgen='LC_ALL=C tr -cd "A-Za-z0-9!#$%&*+,-.:=@^_~" < /dev/urandom | head -c 36'
+alias pwgen='LC_ALL=C tr -cd "A-Za-z0-9!$%&+,-.:=@^_~" < /dev/urandom | head -c 36'
 alias pflog='$DOAS tcpdump -nettttvr /var/log/pflog'
 alias rsrc='$DOAS zfs rollback $(zfs list -H -o name /usr/src)@default'
 alias psrc='$DOAS patch -V none -d /usr <'
@@ -72,14 +72,15 @@ bkup() {
 }
 
 uu() {
-	mntdir=$(mount -p | awk '$2 ~ /mnt\/.+/ && $3 ~ "(cd9660|fusefs|msdosfs)" {print $2}')
-	if [ -n "$mntdir" ]; then
-		sync
-		if $DOAS umount "$mntdir"; then
-			$DOAS rmdir "$mntdir"
-			notify-send -t 3000 "$mntdir is unmounted"
-		else
-			notify-send -t 3000 "Failed to unmount $mntdir"
+	for mntdir in $(mount -p | awk '$2 ~ /mnt\/.+/ && $3 ~ "(cd9660|fusefs|msdosfs)" {print $2}' | sort -r); do
+		if [ -n "$mntdir" ]; then
+			sync
+			if $DOAS umount "$mntdir"; then
+				$DOAS rmdir "$mntdir"
+				notify-send -t 3000 "$mntdir is unmounted"
+			else
+				notify-send -t 3000 "Failed to unmount $mntdir"
+			fi
 		fi
-	fi
+	done
 }
