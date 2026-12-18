@@ -5,7 +5,7 @@ if (( USER_ID )); then
 	exit 1
 fi
 
-VERSION="15.1-RELEASE"
+VERSION="15.2-RELEASE"
 HWMODEL="$(sysctl -n hw.model)"
 TARGET="$(sysctl -n hw.machine)"
 TARGET_ARCH="$(sysctl -n hw.machine_arch)"

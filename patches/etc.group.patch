@@ -1,7 +1,7 @@
 diff -Naur src.orig/etc/group src/etc/group
---- src.orig/etc/group	2025-06-06 00:04:20.000000000 +0000
-+++ src/etc/group	2025-07-16 14:21:21.025242000 +0000
-@@ -4,35 +4,15 @@
+--- src.orig/etc/group	2026-12-11 09:52:38.000000000 +0400
++++ src/etc/group	2026-12-17 14:56:32.058155000 +0400
+@@ -4,36 +4,16 @@
  sys:*:3:
  tty:*:4:
  operator:*:5:root
@@ -16,6 +16,7 @@ diff -Naur src.orig/etc/group src/etc/group
 -smmsp:*:25:
 -mailnull:*:26:
 -guest:*:31:
+ audio:*:43:
  video:*:44:
  realtime:*:47:
  idletime:*:48:
