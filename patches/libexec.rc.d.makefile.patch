@@ -1,6 +1,6 @@
-diff -Naur src.orig/libexec/rc/rc.d/Makefile src/libexec/rc/rc.d/Makefile
---- src.orig/libexec/rc/rc.d/Makefile	2026-12-11 09:52:47.000000000 +0400
-+++ src/libexec/rc/rc.d/Makefile	2026-12-17 15:23:00.442721000 +0400
+diff -Naur src/.zfs/snapshot/ref/libexec/rc/rc.d/Makefile src/libexec/rc/rc.d/Makefile
+--- src/.zfs/snapshot/ref/libexec/rc/rc.d/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/libexec/rc/rc.d/Makefile	2026-12-20 11:40:27.757712000 +0400
 @@ -5,91 +5,12 @@
  CONFSPACKAGE=	rc
  

@@ -1,6 +1,6 @@
-diff -Naur src.orig/sys/sys/terminal.h src/sys/sys/terminal.h
---- src.orig/sys/sys/terminal.h	2025-06-06 03:04:26.000000000 +0300
-+++ src/sys/sys/terminal.h	2025-06-12 14:42:51.192237000 +0300
+diff -Naur src/.zfs/snapshot/ref/sys/sys/terminal.h src/sys/sys/terminal.h
+--- src/.zfs/snapshot/ref/sys/sys/terminal.h	2026-12-11 09:53:30.000000000 +0400
++++ src/sys/sys/terminal.h	2026-12-20 12:01:31.534283000 +0400
 @@ -217,6 +217,7 @@
  void	terminal_mute(struct terminal *tm, int yes);
  void	terminal_input_char(struct terminal *tm, term_char_t c);

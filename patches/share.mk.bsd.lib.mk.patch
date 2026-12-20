@@ -1,7 +1,7 @@
-diff -Naur src.orig/share/mk/bsd.lib.mk src/share/mk/bsd.lib.mk
---- src.orig/share/mk/bsd.lib.mk	2025-06-06 00:04:21.000000000 +0000
-+++ src/share/mk/bsd.lib.mk	2025-06-18 07:42:52.477508000 +0000
-@@ -333,10 +333,7 @@
+diff -Naur src/.zfs/snapshot/ref/share/mk/bsd.lib.mk src/share/mk/bsd.lib.mk
+--- src/.zfs/snapshot/ref/share/mk/bsd.lib.mk	2026-12-11 09:52:56.000000000 +0400
++++ src/share/mk/bsd.lib.mk	2026-12-20 11:51:48.643400000 +0400
+@@ -353,10 +353,7 @@
  all: ${_LIBS}
  .endif
  
@@ -12,8 +12,8 @@ diff -Naur src.orig/share/mk/bsd.lib.mk src/share/mk/bsd.lib.mk
  
  CLEANFILES+=	${_LIBS}
  
-@@ -477,15 +474,6 @@
- LINKTAGS=	dev
+@@ -490,15 +487,6 @@
+ .endif
  .include <bsd.links.mk>
  
 -.if ${MK_MAN} != "no" && !defined(LIBRARIES_ONLY)

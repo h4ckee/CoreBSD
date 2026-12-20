@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.sbin/cron/cron/crontab src/usr.sbin/cron/cron/crontab
---- src.orig/usr.sbin/cron/cron/crontab	2026-06-12 09:36:48.000000000 +0300
-+++ src/usr.sbin/cron/cron/crontab	2026-10-20 18:52:47.657012000 +0300
+diff -Naur src/.zfs/snapshot/ref/usr.sbin/cron/cron/crontab src/usr.sbin/cron/cron/crontab
+--- src/.zfs/snapshot/ref/usr.sbin/cron/cron/crontab	2026-12-11 09:53:34.000000000 +0400
++++ src/usr.sbin/cron/cron/crontab	2026-12-20 12:05:19.708500000 +0400
 @@ -6,17 +6,17 @@
  #
  #minute	hour	mday	month	wday	who	command

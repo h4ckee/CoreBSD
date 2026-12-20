@@ -1,6 +1,6 @@
-diff -Naur src.orig/share/misc/Makefile src/share/misc/Makefile
---- src.orig/share/misc/Makefile	2025-11-28 04:15:54.000000000 +0400
-+++ src/share/misc/Makefile	2025-12-27 15:33:02.834146000 +0400
+diff -Naur src/.zfs/snapshot/ref/share/misc/Makefile src/share/misc/Makefile
+--- src/.zfs/snapshot/ref/share/misc/Makefile	2026-12-11 09:52:56.000000000 +0400
++++ src/share/misc/Makefile	2026-12-20 11:51:29.046697000 +0400
 @@ -3,11 +3,7 @@
  .PATH:	${.CURDIR}/../../sys/dev/usb
  

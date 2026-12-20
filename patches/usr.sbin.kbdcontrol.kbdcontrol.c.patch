@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.sbin/kbdcontrol/kbdcontrol.c src/usr.sbin/kbdcontrol/kbdcontrol.c
---- src.orig/usr.sbin/kbdcontrol/kbdcontrol.c	2025-06-06 03:04:27.000000000 +0300
-+++ src/usr.sbin/kbdcontrol/kbdcontrol.c	2025-06-12 14:35:59.051279000 +0300
+diff -Naur src/.zfs/snapshot/ref/usr.sbin/kbdcontrol/kbdcontrol.c src/usr.sbin/kbdcontrol/kbdcontrol.c
+--- src/.zfs/snapshot/ref/usr.sbin/kbdcontrol/kbdcontrol.c	2026-12-11 09:53:34.000000000 +0400
++++ src/usr.sbin/kbdcontrol/kbdcontrol.c	2026-12-20 12:06:35.873730000 +0400
 @@ -85,12 +85,12 @@
  /* 53-56 */	"\033[D", "\033[E", "\033[C", "+"     ,
  /* 57-60 */	"\033[F", "\033[B", "\033[G", "\033[L",

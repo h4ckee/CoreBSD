@@ -1,7 +1,7 @@
-diff -Naur src.orig/share/zoneinfo/Makefile src/share/zoneinfo/Makefile
---- src.orig/share/zoneinfo/Makefile	2025-06-06 03:04:21.000000000 +0300
-+++ src/share/zoneinfo/Makefile	2025-06-09 11:16:12.755930000 +0300
-@@ -53,39 +53,18 @@
+diff -Naur src/.zfs/snapshot/ref/share/zoneinfo/Makefile src/share/zoneinfo/Makefile
+--- src/.zfs/snapshot/ref/share/zoneinfo/Makefile	2026-12-11 09:52:57.000000000 +0400
++++ src/share/zoneinfo/Makefile	2026-12-20 11:55:49.177805000 +0400
+@@ -52,39 +52,18 @@
  LEAPFILE=
  .endif
  

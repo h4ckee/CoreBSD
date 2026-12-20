@@ -1,6 +1,6 @@
-diff -Naur src.orig/secure/libexec/Makefile src/secure/libexec/Makefile
---- src.orig/secure/libexec/Makefile	2026-12-11 09:52:49.000000000 +0400
-+++ src/secure/libexec/Makefile	2026-12-17 16:45:44.776484000 +0400
+diff -Naur src/.zfs/snapshot/ref/secure/libexec/Makefile src/secure/libexec/Makefile
+--- src/.zfs/snapshot/ref/secure/libexec/Makefile	2026-12-11 09:52:49.000000000 +0400
++++ src/secure/libexec/Makefile	2026-12-20 11:45:18.293060000 +0400
 @@ -2,10 +2,8 @@
  
  SUBDIR=

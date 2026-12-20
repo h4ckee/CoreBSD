@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.sbin/wpa/wpa_supplicant/Makefile src/usr.sbin/wpa/wpa_supplicant/Makefile
---- src.orig/usr.sbin/wpa/wpa_supplicant/Makefile	2026-06-12 10:36:48.000000000 +0400
-+++ src/usr.sbin/wpa/wpa_supplicant/Makefile	2026-06-16 19:08:31.346141000 +0400
+diff -Naur src/.zfs/snapshot/ref/usr.sbin/wpa/wpa_supplicant/Makefile src/usr.sbin/wpa/wpa_supplicant/Makefile
+--- src/.zfs/snapshot/ref/usr.sbin/wpa/wpa_supplicant/Makefile	2026-12-11 09:53:35.000000000 +0400
++++ src/usr.sbin/wpa/wpa_supplicant/Makefile	2026-12-20 12:08:55.128972000 +0400
 @@ -46,6 +46,9 @@
  FILES=	wpa_supplicant.conf
  .endif

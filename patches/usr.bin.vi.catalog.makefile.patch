@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.bin/vi/catalog/Makefile src/usr.bin/vi/catalog/Makefile
---- src.orig/usr.bin/vi/catalog/Makefile	2024-11-29 03:03:48.000000000 +0300
-+++ src/usr.bin/vi/catalog/Makefile	2025-06-07 13:51:13.399380000 +0300
+diff -Naur src/.zfs/snapshot/ref/usr.bin/vi/catalog/Makefile src/usr.bin/vi/catalog/Makefile
+--- src/.zfs/snapshot/ref/usr.bin/vi/catalog/Makefile	2026-12-11 09:53:34.000000000 +0400
++++ src/usr.bin/vi/catalog/Makefile	2026-12-20 12:04:41.140191000 +0400
 @@ -6,8 +6,7 @@
  V=	${.CURDIR}/../../../contrib/nvi
  

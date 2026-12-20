@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.bin/Makefile src/usr.bin/Makefile
---- src.orig/usr.bin/Makefile	2026-12-11 09:53:32.000000000 +0400
-+++ src/usr.bin/Makefile	2026-12-18 14:55:07.157284000 +0400
+diff -Naur src/.zfs/snapshot/ref/usr.bin/Makefile src/usr.bin/Makefile
+--- src/.zfs/snapshot/ref/usr.bin/Makefile	2026-12-11 09:53:32.000000000 +0400
++++ src/usr.bin/Makefile	2026-12-20 12:03:54.769728000 +0400
 @@ -1,41 +1,29 @@
  .include <src.opts.mk>
  

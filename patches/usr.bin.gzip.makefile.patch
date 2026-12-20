@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.bin/gzip/Makefile src/usr.bin/gzip/Makefile
---- src.orig/usr.bin/gzip/Makefile	2024-11-29 03:03:48.000000000 +0300
-+++ src/usr.bin/gzip/Makefile	2025-05-14 18:11:38.097792000 +0300
+diff -Naur src/.zfs/snapshot/ref/usr.bin/gzip/Makefile src/usr.bin/gzip/Makefile
+--- src/.zfs/snapshot/ref/usr.bin/gzip/Makefile	2026-12-11 09:53:33.000000000 +0400
++++ src/usr.bin/gzip/Makefile	2026-12-20 12:02:36.960211000 +0400
 @@ -3,7 +3,7 @@
  .include <src.opts.mk>
  

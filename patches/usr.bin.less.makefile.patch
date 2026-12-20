@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.bin/less/Makefile src/usr.bin/less/Makefile
---- src.orig/usr.bin/less/Makefile	2026-12-11 09:53:33.000000000 +0400
-+++ src/usr.bin/less/Makefile	2026-12-18 14:59:51.272005000 +0400
+diff -Naur src/.zfs/snapshot/ref/usr.bin/less/Makefile src/usr.bin/less/Makefile
+--- src/.zfs/snapshot/ref/usr.bin/less/Makefile	2026-12-11 09:53:33.000000000 +0400
++++ src/usr.bin/less/Makefile	2026-12-20 12:02:57.159249000 +0400
 @@ -6,7 +6,7 @@
  	line.c linenum.c lmsg.c lsystem.c mark.c optfunc.c option.c \
  	opttbl.c os.c output.c pattern.c position.c prompt.c search.c \

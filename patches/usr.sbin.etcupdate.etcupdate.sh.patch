@@ -1,6 +1,6 @@
-diff -Naur src.orig/usr.sbin/etcupdate/etcupdate.sh src/usr.sbin/etcupdate/etcupdate.sh
---- src.orig/usr.sbin/etcupdate/etcupdate.sh	2025-08-12 15:13:42.839368000 +0000
-+++ src/usr.sbin/etcupdate/etcupdate.sh	2025-08-12 15:13:29.107389000 +0000
+diff -Naur src/.zfs/snapshot/ref/usr.sbin/etcupdate/etcupdate.sh src/usr.sbin/etcupdate/etcupdate.sh
+--- src/.zfs/snapshot/ref/usr.sbin/etcupdate/etcupdate.sh	2026-12-11 09:53:34.000000000 +0400
++++ src/usr.sbin/etcupdate/etcupdate.sh	2026-12-20 12:05:38.967758000 +0400
 @@ -1,33 +1,5 @@
  #!/bin/sh
  #

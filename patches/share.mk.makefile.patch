@@ -1,8 +1,8 @@
-diff -Naur src.orig/share/mk/Makefile src/share/mk/Makefile
---- src.orig/share/mk/Makefile	2024-11-29 03:03:43.000000000 +0300
-+++ src/share/mk/Makefile	2025-05-17 19:48:56.851704000 +0300
-@@ -14,7 +14,6 @@
- 
+diff -Naur src/.zfs/snapshot/ref/share/mk/Makefile src/share/mk/Makefile
+--- src/.zfs/snapshot/ref/share/mk/Makefile	2026-12-11 09:52:56.000000000 +0400
++++ src/share/mk/Makefile	2026-12-20 11:52:11.323017000 +0400
+@@ -13,7 +13,6 @@
+ PACKAGE= bmake
  FILES=	\
  	auto.obj.mk \
 -	bsd.README \

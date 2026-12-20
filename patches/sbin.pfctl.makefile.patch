@@ -1,7 +1,7 @@
-diff -Naur src.orig/sbin/pfctl/Makefile src/sbin/pfctl/Makefile
---- src.orig/sbin/pfctl/Makefile	2025-06-06 00:04:20.000000000 +0000
-+++ src/sbin/pfctl/Makefile	2025-08-03 05:57:34.394879000 +0000
-@@ -2,7 +2,7 @@
+diff -Naur src/.zfs/snapshot/ref/sbin/pfctl/Makefile src/sbin/pfctl/Makefile
+--- src/.zfs/snapshot/ref/sbin/pfctl/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/sbin/pfctl/Makefile	2026-12-20 11:44:15.936990000 +0400
+@@ -1,7 +1,7 @@
  .include <src.opts.mk>
  
  PACKAGE=pf

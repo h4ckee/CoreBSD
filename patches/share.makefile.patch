@@ -1,7 +1,7 @@
-diff -Naur src.orig/share/Makefile src/share/Makefile
---- src.orig/share/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/share/Makefile	2025-06-01 21:07:37.493902000 +0300
-@@ -23,7 +23,6 @@
+diff -Naur src/.zfs/snapshot/ref/share/Makefile src/share/Makefile
+--- src/.zfs/snapshot/ref/share/Makefile	2026-12-11 09:52:49.000000000 +0400
++++ src/share/Makefile	2026-12-20 11:49:23.207397000 +0400
+@@ -22,7 +22,6 @@
  	skel \
  	${_snmp} \
  	${_syscons} \
@@ -9,7 +9,7 @@ diff -Naur src.orig/share/Makefile src/share/Makefile
  	termcap \
  	${_timedef} \
  	${_vt} \
-@@ -35,7 +34,7 @@
+@@ -34,7 +33,7 @@
  _snmp=		snmp
  .endif
  
@@ -18,7 +18,7 @@ diff -Naur src.orig/share/Makefile src/share/Makefile
  _dtrace=	dtrace
  .endif
  
-@@ -52,10 +51,10 @@
+@@ -55,10 +54,10 @@
  .endif
  
  .if ${MK_LOCALES} != "no"

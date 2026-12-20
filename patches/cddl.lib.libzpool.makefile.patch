@@ -1,7 +1,7 @@
-diff -Naur src.orig/cddl/lib/libzpool/Makefile src/cddl/lib/libzpool/Makefile
---- src.orig/cddl/lib/libzpool/Makefile	2025-11-28 04:15:47.000000000 +0400
-+++ src/cddl/lib/libzpool/Makefile	2025-12-26 12:48:06.605859000 +0400
-@@ -289,11 +289,6 @@
+diff -Naur src/.zfs/snapshot/ref/cddl/lib/libzpool/Makefile src/cddl/lib/libzpool/Makefile
+--- src/.zfs/snapshot/ref/cddl/lib/libzpool/Makefile	2026-12-11 09:51:53.000000000 +0400
++++ src/cddl/lib/libzpool/Makefile	2026-12-20 11:21:27.964825000 +0400
+@@ -286,11 +286,6 @@
  
  CSTD=	c99
  

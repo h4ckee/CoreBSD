@@ -1,7 +1,7 @@
-diff -Naur src.orig/sbin/reboot/Makefile src/sbin/reboot/Makefile
---- src.orig/sbin/reboot/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/sbin/reboot/Makefile	2025-05-14 15:07:36.469632000 +0300
-@@ -5,6 +5,10 @@
+diff -Naur src/.zfs/snapshot/ref/sbin/reboot/Makefile src/sbin/reboot/Makefile
+--- src/.zfs/snapshot/ref/sbin/reboot/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/sbin/reboot/Makefile	2026-12-20 11:44:35.066736000 +0400
+@@ -3,6 +3,10 @@
  MAN=	reboot.8 nextboot.8
  MLINKS=	reboot.8 halt.8 reboot.8 fastboot.8 reboot.8 fasthalt.8
  

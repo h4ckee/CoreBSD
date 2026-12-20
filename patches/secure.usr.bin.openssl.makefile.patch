@@ -1,7 +1,7 @@
-diff -Naur src.orig/secure/usr.bin/openssl/Makefile src/secure/usr.bin/openssl/Makefile
---- src.orig/secure/usr.bin/openssl/Makefile	2025-06-06 03:04:20.000000000 +0300
-+++ src/secure/usr.bin/openssl/Makefile	2025-06-12 13:51:49.716847000 +0300
-@@ -6,9 +6,6 @@
+diff -Naur src/.zfs/snapshot/ref/secure/usr.bin/openssl/Makefile src/secure/usr.bin/openssl/Makefile
+--- src/.zfs/snapshot/ref/secure/usr.bin/openssl/Makefile	2026-12-11 09:52:49.000000000 +0400
++++ src/secure/usr.bin/openssl/Makefile	2026-12-20 11:45:38.669429000 +0400
+@@ -5,9 +5,6 @@
  
  LIBADD=	ssl crypto
  

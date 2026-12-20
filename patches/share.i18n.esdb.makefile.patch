@@ -1,6 +1,6 @@
-diff -Naur src.orig/share/i18n/esdb/Makefile src/share/i18n/esdb/Makefile
---- src.orig/share/i18n/esdb/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/share/i18n/esdb/Makefile	2025-06-07 16:23:26.365986000 +0300
+diff -Naur src/.zfs/snapshot/ref/share/i18n/esdb/Makefile src/share/i18n/esdb/Makefile
+--- src/.zfs/snapshot/ref/share/i18n/esdb/Makefile	2026-12-11 09:52:55.000000000 +0400
++++ src/share/i18n/esdb/Makefile	2026-12-20 11:48:15.614163000 +0400
 @@ -2,8 +2,7 @@
  
  FILESDIR= ${ESDBDIR}

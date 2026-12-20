@@ -1,6 +1,6 @@
-diff -Naur src.orig/share/colldef_unicode/Makefile src/share/colldef_unicode/Makefile
---- src.orig/share/colldef_unicode/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/share/colldef_unicode/Makefile	2025-06-08 17:46:02.274607000 +0300
+diff -Naur src/.zfs/snapshot/ref/share/colldef_unicode/Makefile src/share/colldef_unicode/Makefile
+--- src/.zfs/snapshot/ref/share/colldef_unicode/Makefile	2026-12-11 09:52:52.000000000 +0400
++++ src/share/colldef_unicode/Makefile	2026-12-20 11:46:00.993266000 +0400
 @@ -16,90 +16,8 @@
  	-V ${CLDR_VERSION} \
  	-f ${MAPLOC}/map.${.TARGET:T:R:E:C/@.*//} ${.OBJDIR}/${.IMPSRC:T:R}

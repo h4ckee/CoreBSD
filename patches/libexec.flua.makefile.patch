@@ -1,6 +1,6 @@
-diff -Naur src.orig/libexec/flua/Makefile src/libexec/flua/Makefile
---- src.orig/libexec/flua/Makefile	2026-06-12 10:36:43.000000000 +0400
-+++ src/libexec/flua/Makefile	2026-06-14 21:57:09.598802000 +0400
+diff -Naur src/.zfs/snapshot/ref/libexec/flua/Makefile src/libexec/flua/Makefile
+--- src/.zfs/snapshot/ref/libexec/flua/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/libexec/flua/Makefile	2026-12-20 11:39:27.652442000 +0400
 @@ -36,7 +36,6 @@
  .else
  

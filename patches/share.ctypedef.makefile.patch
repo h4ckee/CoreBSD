@@ -1,7 +1,7 @@
-diff -Naur src.orig/share/ctypedef/Makefile src/share/ctypedef/Makefile
---- src.orig/share/ctypedef/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/share/ctypedef/Makefile	2025-06-08 17:49:25.817872000 +0300
-@@ -17,203 +17,9 @@
+diff -Naur src/.zfs/snapshot/ref/share/ctypedef/Makefile src/share/ctypedef/Makefile
+--- src/.zfs/snapshot/ref/share/ctypedef/Makefile	2026-12-11 09:52:55.000000000 +0400
++++ src/share/ctypedef/Makefile	2026-12-20 11:46:22.794214000 +0400
+@@ -16,203 +16,9 @@
  	-i ${.IMPSRC} ${.OBJDIR}/${.IMPSRC:T:R}
  
  LOCALES+=	C.UTF-8

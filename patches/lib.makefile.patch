@@ -1,6 +1,6 @@
-diff -Naur src.orig/lib/Makefile src/lib/Makefile
---- src.orig/lib/Makefile	2026-06-12 10:36:42.000000000 +0400
-+++ src/lib/Makefile	2026-06-17 14:47:41.134607000 +0400
+diff -Naur src/.zfs/snapshot/ref/lib/Makefile src/lib/Makefile
+--- src/.zfs/snapshot/ref/lib/Makefile	2026-12-11 09:52:38.000000000 +0400
++++ src/lib/Makefile	2026-12-20 11:38:24.886497000 +0400
 @@ -29,17 +29,11 @@
  
  SUBDIR=	${SUBDIR_BOOTSTRAP} \
@@ -34,7 +34,7 @@ diff -Naur src.orig/lib/Makefile src/lib/Makefile
  	libexecinfo \
  	libexpat \
  	libfetch \
-@@ -64,7 +56,6 @@
+@@ -65,7 +57,6 @@
  	libgeom \
  	libifconfig \
  	libipsec \
@@ -42,7 +42,7 @@ diff -Naur src.orig/lib/Makefile src/lib/Makefile
  	libjail \
  	libkiconv \
  	libkldelf \
-@@ -73,53 +64,32 @@
+@@ -74,53 +65,32 @@
  	liblzma \
  	libmemstat \
  	libmd \
@@ -96,7 +96,7 @@ diff -Naur src.orig/lib/Makefile src/lib/Makefile
  SUBDIR_DEPEND_googletest= libregex
  SUBDIR_DEPEND_libarchive= libz libbz2 libexpat liblzma libmd libzstd
  SUBDIR_DEPEND_libauditdm= libbsm
-@@ -141,7 +111,7 @@
+@@ -142,7 +112,7 @@
  .endif
  SUBDIR_DEPEND_libmagic= libz
  SUBDIR_DEPEND_libmemstat= libkvm
@@ -105,7 +105,7 @@ diff -Naur src.orig/lib/Makefile src/lib/Makefile
  SUBDIR_DEPEND_libpjdlog= libutil
  SUBDIR_DEPEND_libprocstat= libkvm libutil
  SUBDIR_DEPEND_libradius= libmd
-@@ -155,8 +125,6 @@
+@@ -156,8 +126,6 @@
  .if ${MK_OFED} != "no"
  SUBDIR_DEPEND_libpcap= ofed
  .endif
@@ -114,7 +114,7 @@ diff -Naur src.orig/lib/Makefile src/lib/Makefile
  
  # NB: keep these sorted by MK_* knobs
  
-@@ -223,20 +191,12 @@
+@@ -224,20 +192,12 @@
  SUBDIR.${MK_BHYVE}+=	libvmmapi
  .endif
  

@@ -101,8 +101,7 @@ extract_sources() {
 	-delete
 	echo "$VERSION" > "$SRCDIR"/VERSION
 	rm -f "$TMPDIR"/"$BASESRC" "$TMPDIR"/"$MKSHSRC"
-	zfs snapshot "$SRCPOOL"@default
-	zfs clone "$SRCPOOL"@default "$SRCPOOL".orig
+	zfs snapshot "$SRCPOOL"@ref
 }
 
 check_sources() {
@@ -121,7 +120,7 @@ check_sources() {
 
 patch_sources() {
 	check_sources
-	zfs rollback "$SRCPOOL"@default
+	zfs rollback "$SRCPOOL"@ref
 	echo "===> Patching $SRCDIR"
 	cp -R "$CURDIR"/files/mksh		"$SRCDIR"/bin/
 	cp -R "$CURDIR"/files/doas		"$SRCDIR"/usr.bin/
