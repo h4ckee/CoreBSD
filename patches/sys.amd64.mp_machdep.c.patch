@@ -1,0 +1,18 @@
+diff -Naur src/.zfs/snapshot/ref/sys/amd64/amd64/mp_machdep.c src/sys/amd64/amd64/mp_machdep.c
+--- src/.zfs/snapshot/ref/sys/amd64/amd64/mp_machdep.c	2026-12-11 09:52:57.000000000 +0400
++++ src/sys/amd64/amd64/mp_machdep.c	2026-12-21 19:31:27.416830000 +0400
+@@ -522,11 +522,11 @@
+ 
+ 	ipi_startup(apic_id, vector);
+ 
+-	/* Wait up to 5 seconds for it to start. */
+-	for (ms = 0; ms < 5000; ms++) {
++	/* Wait up to 5 seconds for it to start (poll every 10 us, not 1 ms). */
++	for (ms = 0; ms < 500000; ms++) {
+ 		if (mp_naps > cpus)
+ 			return 1;	/* return SUCCESS */
+-		DELAY(1000);
++		DELAY(10);
+ 	}
+ 	return 0;		/* return FAILURE */
+ }

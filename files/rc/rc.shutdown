@@ -18,7 +18,7 @@ if (( ${#services[@]} )); then
 	i=${#services[@]}
 	while (( --i >= 0 )); do
 		case "${services[$i]}" in
-		\!*)	;;
+		\!*)	continue ;;
 		*)	if [ -x /etc/rc.d/"${services[$i]#@}" ]; then
 				/etc/rc.d/"${services[$i]#@}" stop
 			elif [ -x /usr/local/etc/rc.d/"${services[$i]#@}" ]; then
@@ -28,6 +28,8 @@ if (( ${#services[@]} )); then
 		esac
 	done
 fi
+
+rm -f /var/run/*.pid
 
 for mixer in /dev/mixer[0-9]; do
 	if [ -c "$mixer" ]; then

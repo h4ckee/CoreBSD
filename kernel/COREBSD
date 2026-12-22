@@ -31,16 +31,10 @@ nooptions	COMPAT_FREEBSD6
 nooptions	COMPAT_FREEBSD7
 nooptions	COMPAT_FREEBSD9
 nooptions	COMPAT_FREEBSD10
-nooptions	COMPAT_FREEBSD11
-nooptions	COMPAT_FREEBSD12
-nooptions	COMPAT_FREEBSD13
-nooptions	COMPAT_FREEBSD14
 nooptions	KTRACE
 nooptions	STACK
 nooptions	HWPMC_HOOKS
 nooptions	AUDIT
-nooptions	CAPABILITY_MODE
-nooptions	CAPABILITIES
 nooptions	MAC
 nooptions	KDTRACE_FRAME
 nooptions	KDTRACE_HOOKS
@@ -55,8 +49,6 @@ nooptions	NETGDB
 nooptions	COMPAT_LINUXKPI
 nooptions	SC_PIXEL_MODE
 nooptions	XENHVM
-nooptions	USB_DEBUG
-nooptions	HID_DEBUG
 
 nodevice	smbios
 nodevice	ufshci

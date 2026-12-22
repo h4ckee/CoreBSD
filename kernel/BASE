@@ -21,7 +21,7 @@ options		CD9660_ICONV
 options		GEOM_LABEL
 options		SCSI_NO_SENSE_STRINGS
 options		SCSI_NO_OP_STRINGS
-options		SCSI_DELAY=1000
+options		SCSI_DELAY=0
 options		SYSVSHM
 options		SYSVMSG
 options		SYSVSEM
@@ -81,6 +81,7 @@ device		netmap
 options		EVDEV_SUPPORT
 device		evdev
 device		uinput
+options		USB_DEBUG
 device		ehci
 device		usb
 device		hkbd

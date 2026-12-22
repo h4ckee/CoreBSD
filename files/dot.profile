@@ -11,6 +11,9 @@ else
 fi
 export PAGER=less
 export ENV=~/.shrc
+export DISTDIR=/var/cache/distfiles
+export PACKAGES=/var/cache/pkg
+export WRKDIRPREFIX=/usr/obj
 export UGEN=$(usbconfig | awk -F: '{ if (tolower($0) ~ /mouse.+pwr=off/) print $1 }')
 ls -t ~/.serverauth.* 2>/dev/null | tail -n +2 | xargs rm -f --
 if [ -z "$SSH_CONNECTION" ]; then

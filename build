@@ -9,6 +9,7 @@ VERSION="15.2-RELEASE"
 HWMODEL="$(sysctl -n hw.model)"
 TARGET="$(sysctl -n hw.machine)"
 TARGET_ARCH="$(sysctl -n hw.machine_arch)"
+TSCFREQ="$(sysctl -n machdep.tsc_freq)"
 BASEURL="http://ftp2.ru.freebsd.org/pub/FreeBSD/releases/${TARGET}/${VERSION}"
 MKSHURL="http://www.mirbsd.org/MirOS/dist/mir/mksh"
 DOASURL="https://codeberg.org/thejessesmith/doas/archive"
@@ -156,6 +157,7 @@ patch_sources() {
 		;;
 	*)	echo "Profile for $HWMODEL is not defined"; exit 1 ;;
 	esac
+	sed -E -i '' "/machdep.tsc_freq_early/s/=.*/=\"$TSCFREQ\"/" "$SRCDIR"/stand/defaults/loader_local.conf
 
 	for patch in "$CURDIR"/patches/*.patch; do
 		echo " * ${patch##*/}"
