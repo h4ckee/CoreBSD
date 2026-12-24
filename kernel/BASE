@@ -49,7 +49,6 @@ device		xdr
 device		cpufreq
 device		coretemp
 device		acpi
-# device	smbios
 options		IOMMU
 device		pci
 device		ahci
@@ -61,7 +60,6 @@ device		atkbdc
 device		atkbd
 device		kbdmux
 device		vt
-device		vt_vga
 device		vt_vbefb
 device		agp
 device		iflib
