@@ -1,7 +1,7 @@
-diff -Naur src.orig/usr.bin/login/Makefile src/usr.bin/login/Makefile
---- src.orig/usr.bin/login/Makefile	2025-06-06 00:04:27.000000000 +0000
-+++ src/usr.bin/login/Makefile	2025-07-01 07:41:27.206396000 +0000
-@@ -5,10 +5,9 @@
+diff -Naur src/.zfs/snapshot/ref/usr.bin/login/Makefile src/usr.bin/login/Makefile
+--- src/.zfs/snapshot/ref/usr.bin/login/Makefile	2026-12-11 09:53:33.000000000 +0400
++++ src/usr.bin/login/Makefile	2026-12-20 12:03:15.378414000 +0400
+@@ -3,10 +3,9 @@
  
  PACKAGE=	runtime
  

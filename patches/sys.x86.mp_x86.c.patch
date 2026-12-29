@@ -1,0 +1,23 @@
+diff -Naur src/.zfs/snapshot/ref/sys/x86/x86/mp_x86.c src/sys/x86/x86/mp_x86.c
+--- src/.zfs/snapshot/ref/sys/x86/x86/mp_x86.c	2026-12-11 09:53:30.000000000 +0400
++++ src/sys/x86/x86/mp_x86.c	2026-12-21 19:27:53.475556000 +0400
+@@ -155,6 +155,10 @@
+ 	"Allow interrupts on HTT logical CPUs");
+ 
+ static int	intr_apic_id_limit = -1;
++/* Local: INIT IPI -> STARTUP IPI delay; 10 ms per the MP spec, 0 is fine on modern CPUs. */
++static int ap_init_delay_us = 10000;
++SYSCTL_INT(_machdep, OID_AUTO, ap_init_delay_us, CTLFLAG_RDTUN,
++    &ap_init_delay_us, 0, "Delay between INIT and STARTUP IPI when starting APs (us)");
+ SYSCTL_INT(_machdep, OID_AUTO, intr_apic_id_limit, CTLFLAG_RDTUN,
+ 	&intr_apic_id_limit, 0,
+ 	"Maximum permitted APIC ID for interrupt delivery (-1 is unlimited)");
+@@ -1257,7 +1261,7 @@
+ 	    APIC_LEVEL_DEASSERT | APIC_DESTMODE_PHY | APIC_DELMODE_INIT,
+ 	    apic_id);
+ 
+-	DELAY(10000);		/* wait ~10mS */
++	DELAY(ap_init_delay_us);	/* wait ~10mS by default */
+ 
+ 	/*
+ 	 * next we do a STARTUP IPI: the previous INIT IPI might still be

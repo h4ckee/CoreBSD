@@ -1,7 +1,7 @@
-diff -Naur src.orig/usr.sbin/etcupdate/Makefile src/usr.sbin/etcupdate/Makefile
---- src.orig/usr.sbin/etcupdate/Makefile	2025-06-06 00:04:27.000000000 +0000
-+++ src/usr.sbin/etcupdate/Makefile	2025-08-12 15:01:33.712483000 +0000
-@@ -3,6 +3,7 @@
+diff -Naur src/.zfs/snapshot/ref/usr.sbin/etcupdate/Makefile src/usr.sbin/etcupdate/Makefile
+--- src/.zfs/snapshot/ref/usr.sbin/etcupdate/Makefile	2026-12-11 09:53:34.000000000 +0400
++++ src/usr.sbin/etcupdate/Makefile	2026-12-20 12:05:57.136297000 +0400
+@@ -2,6 +2,7 @@
  
  SCRIPTS=etcupdate.sh
  MAN=	etcupdate.8

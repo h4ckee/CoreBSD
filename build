@@ -5,10 +5,11 @@ if (( USER_ID )); then
 	exit 1
 fi
 
-VERSION="15.1-RELEASE"
+VERSION="15.2-RELEASE"
 HWMODEL="$(sysctl -n hw.model)"
 TARGET="$(sysctl -n hw.machine)"
 TARGET_ARCH="$(sysctl -n hw.machine_arch)"
+TSCFREQ="$(sysctl -n machdep.tsc_freq)"
 BASEURL="http://ftp2.ru.freebsd.org/pub/FreeBSD/releases/${TARGET}/${VERSION}"
 MKSHURL="http://www.mirbsd.org/MirOS/dist/mir/mksh"
 DOASURL="https://codeberg.org/thejessesmith/doas/archive"
@@ -101,8 +102,7 @@ extract_sources() {
 	-delete
 	echo "$VERSION" > "$SRCDIR"/VERSION
 	rm -f "$TMPDIR"/"$BASESRC" "$TMPDIR"/"$MKSHSRC"
-	zfs snapshot "$SRCPOOL"@default
-	zfs clone "$SRCPOOL"@default "$SRCPOOL".orig
+	zfs snapshot "$SRCPOOL"@ref
 }
 
 check_sources() {
@@ -121,7 +121,7 @@ check_sources() {
 
 patch_sources() {
 	check_sources
-	zfs rollback "$SRCPOOL"@default
+	zfs rollback "$SRCPOOL"@ref
 	echo "===> Patching $SRCDIR"
 	cp -R "$CURDIR"/files/mksh		"$SRCDIR"/bin/
 	cp -R "$CURDIR"/files/doas		"$SRCDIR"/usr.bin/
@@ -146,17 +146,27 @@ patch_sources() {
 	cp "$CURDIR"/files/wpa_supplicant.conf	"$SRCDIR"/usr.sbin/wpa/wpa_supplicant/
 	case "$HWMODEL" in
 	*Core\(TM\)\ i[57]*)
-		sed -E -i '' '/hw\.(ath|psm)/d' "$SRCDIR"/sbin/sysctl/sysctl.conf
+		sed -E -i '' '/^hw\.(ath|psm)/d' "$SRCDIR"/sbin/sysctl/sysctl.conf
+		sed -E -i '' \
+			-e '/^wlan0/d' \
+			-e '/^mtu/s/=.*/="1358"/' \
+			-e '/^modules/s/=.*/=(acpi_ibm i915kms)/' \
+		"$SRCDIR"/libexec/rc/rc.conf
+		sed -E -i '' \
+			-e '/^hw\.vga\.textmode/d' \
+			-e '/^vbe_max_resolution/s/=.*/="1600x900"/' \
+		"$SRCDIR"/stand/defaults/loader_local.conf
 		;;
 	*Core\(TM\)2*)
-		sed -E -i '' '/hw\.acpi/d' "$SRCDIR"/sbin/sysctl/sysctl.conf
+		sed -E -i '' '/^hw\.acpi/d' "$SRCDIR"/sbin/sysctl/sysctl.conf
 		sed -E -i '' \
-			-e '/(hw\.acpi|compat\.linuxkpi)/d' \
-			-e '/vfs.zfs.txg.timeout/s/=.*/="30"/' \
+			-e '/^(hw\.acpi|compat\.linuxkpi)/d' \
+			-e '/^vfs.zfs.txg.timeout/s/=.*/="30"/' \
 		"$SRCDIR"/stand/defaults/loader_local.conf
 		;;
 	*)	echo "Profile for $HWMODEL is not defined"; exit 1 ;;
 	esac
+	sed -E -i '' "/^machdep.tsc_freq_early/s/=.*/=\"$TSCFREQ\"/" "$SRCDIR"/stand/defaults/loader_local.conf
 
 	for patch in "$CURDIR"/patches/*.patch; do
 		echo " * ${patch##*/}"

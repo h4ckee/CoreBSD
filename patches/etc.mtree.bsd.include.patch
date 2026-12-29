@@ -1,6 +1,6 @@
-diff -Naur src.orig/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
---- src.orig/etc/mtree/BSD.include.dist	2026-06-12 10:36:42.000000000 +0400
-+++ src/etc/mtree/BSD.include.dist	2026-06-14 21:02:28.063107000 +0400
+diff -Naur src/.zfs/snapshot/ref/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
+--- src/.zfs/snapshot/ref/etc/mtree/BSD.include.dist	2026-12-11 09:52:38.000000000 +0400
++++ src/etc/mtree/BSD.include.dist	2026-12-20 11:29:02.970865000 +0400
 @@ -6,14 +6,8 @@
  .
      arpa
@@ -16,7 +16,7 @@ diff -Naur src.orig/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
      c++
          v1
              __algorithm
-@@ -149,8 +143,6 @@
+@@ -227,8 +221,6 @@
          ..
          mfi
          ..
@@ -25,7 +25,7 @@ diff -Naur src.orig/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
          mmc
          ..
          mpt
-@@ -167,8 +159,6 @@
+@@ -247,8 +239,6 @@
          ..
          pci
          ..
@@ -34,7 +34,7 @@ diff -Naur src.orig/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
          ppbus
          ..
          pwm
-@@ -185,13 +175,9 @@
+@@ -267,13 +257,9 @@
          ..
          vkbd
          ..
@@ -48,7 +48,7 @@ diff -Naur src.orig/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
      edit                tags=package=runtime-dev
          readline        tags=package=runtime-dev
          ..
-@@ -252,36 +238,12 @@
+@@ -334,36 +320,12 @@
          virstor
          ..
      ..
@@ -85,7 +85,7 @@ diff -Naur src.orig/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
      libxo               tags=package=runtime-dev
      ..
      lzma                tags=package=xz-dev
-@@ -299,10 +261,6 @@
+@@ -381,10 +343,6 @@
      net80211
      ..
      netgraph
@@ -96,7 +96,7 @@ diff -Naur src.orig/etc/mtree/BSD.include.dist src/etc/mtree/BSD.include.dist
          netflow
          ..
      ..
-@@ -332,50 +290,18 @@
+@@ -414,50 +372,18 @@
      ..
      nfsclient
      ..

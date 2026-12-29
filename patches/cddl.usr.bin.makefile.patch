@@ -1,7 +1,7 @@
-diff -Naur src.orig/cddl/usr.bin/Makefile src/cddl/usr.bin/Makefile
---- src.orig/cddl/usr.bin/Makefile	2024-11-29 03:03:36.000000000 +0300
-+++ src/cddl/usr.bin/Makefile	2025-06-06 16:13:46.620821000 +0300
-@@ -8,11 +8,6 @@
+diff -Naur src/.zfs/snapshot/ref/cddl/usr.bin/Makefile src/cddl/usr.bin/Makefile
+--- src/.zfs/snapshot/ref/cddl/usr.bin/Makefile	2026-12-11 09:51:53.000000000 +0400
++++ src/cddl/usr.bin/Makefile	2026-12-20 11:26:19.327949000 +0400
+@@ -7,11 +7,6 @@
  
  SUBDIR.${MK_TESTS}+= tests
  

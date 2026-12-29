@@ -1,9 +1,9 @@
-diff -Naur src.orig/sbin/devd/Makefile src/sbin/devd/Makefile
---- src.orig/sbin/devd/Makefile	2026-06-12 10:36:43.000000000 +0400
-+++ src/sbin/devd/Makefile	2026-06-17 14:54:07.459264000 +0400
-@@ -6,9 +6,6 @@
- CONFS=	devd.conf
+diff -Naur src/.zfs/snapshot/ref/sbin/devd/Makefile src/sbin/devd/Makefile
+--- src/.zfs/snapshot/ref/sbin/devd/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/sbin/devd/Makefile	2026-12-20 11:42:09.630697000 +0400
+@@ -7,9 +7,6 @@
  DEVD=	devmatch.conf
+ DEVD+=	growfs_postboot.conf
  DEVDDIR=	/etc/devd
 -.if ${MK_ACPI} != "no"
 -DEVD+=	asus.conf
@@ -11,9 +11,9 @@ diff -Naur src.orig/sbin/devd/Makefile src/sbin/devd/Makefile
  
  .if ${MK_AUTOFS} != "no"
  CONFGROUPS+=		AUTOFS
-@@ -27,11 +24,6 @@
- POWERPROFILE+=		power_profile.conf
+@@ -31,11 +28,6 @@
  POWERPROFILEPACKAGE=	acpi
+ .endif
  
 -CONFGROUPS+=		CONSOLE
 -CONSOLEDIR=		${DEVDDIR}
@@ -23,7 +23,7 @@ diff -Naur src.orig/sbin/devd/Makefile src/sbin/devd/Makefile
  .if ${MK_BLUETOOTH} != "no"
  CONFGROUPS+=		BLUETOOTH
  BLUETOOTHDIR=		${DEVDDIR}
-@@ -44,22 +36,6 @@
+@@ -48,22 +40,6 @@
  HYPERVDIR=${DEVDDIR}
  HYPERV+=	hyperv.conf
  HYPERVPACKAGE=	hyperv-tools

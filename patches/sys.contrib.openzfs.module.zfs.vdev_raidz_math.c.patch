@@ -1,0 +1,32 @@
+diff -Naur src/.zfs/snapshot/ref/sys/contrib/openzfs/module/zfs/vdev_raidz_math.c src/sys/contrib/openzfs/module/zfs/vdev_raidz_math.c
+--- src/.zfs/snapshot/ref/sys/contrib/openzfs/module/zfs/vdev_raidz_math.c	2026-12-11 09:53:11.000000000 +0400
++++ src/sys/contrib/openzfs/module/zfs/vdev_raidz_math.c	2026-12-21 19:41:37.012098000 +0400
+@@ -359,7 +359,7 @@
+ #define	BENCH_D_COLS	(8ULL)
+ #define	BENCH_COLS	(BENCH_D_COLS + PARITY_PQR)
+ #define	BENCH_ZIO_SIZE	(1ULL << SPA_OLD_MAXBLOCKSHIFT)	/* 128 kiB */
+-#define	BENCH_NS	MSEC2NSEC(1)			/* 1ms */
++#define	BENCH_NS	USEC2NSEC(100)			/* MINI: 100 us per implementation */
+ 
+ typedef void (*benchmark_fn)(raidz_map_t *rm, const int fn);
+ 
+@@ -398,7 +398,7 @@
+ 	hrtime_t t_start, t_diff;
+ 	raidz_impl_ops_t *curr_impl;
+ 	raidz_impl_kstat_t *fstat = &raidz_impl_kstats[raidz_supp_impl_cnt];
+-	int impl, i;
++	int impl;
+ 
+ 	for (impl = 0; impl < raidz_supp_impl_cnt; impl++) {
+ 		/* set an implementation to benchmark */
+@@ -409,8 +409,8 @@
+ 		t_start = gethrtime();
+ 
+ 		do {
+-			for (i = 0; i < 5; i++, run_cnt++)
+-				bench_fn(bench_rm, fn);
++			bench_fn(bench_rm, fn);
++			run_cnt++;
+ 
+ 			t_diff = gethrtime() - t_start;
+ 		} while (t_diff < BENCH_NS);

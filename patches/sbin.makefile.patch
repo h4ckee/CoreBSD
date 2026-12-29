@@ -1,6 +1,6 @@
-diff -Naur src.orig/sbin/Makefile src/sbin/Makefile
---- src.orig/sbin/Makefile	2025-11-28 04:15:53.000000000 +0400
-+++ src/sbin/Makefile	2025-12-30 16:25:49.396958000 +0400
+diff -Naur src/.zfs/snapshot/ref/sbin/Makefile src/sbin/Makefile
+--- src/.zfs/snapshot/ref/sbin/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/sbin/Makefile	2026-12-20 11:43:55.592766000 +0400
 @@ -2,28 +2,13 @@
  
  SUBDIR=adjkerntz \
@@ -28,9 +28,9 @@ diff -Naur src.orig/sbin/Makefile src/sbin/Makefile
 -	ggate \
 -	growfs \
  	ifconfig \
- 	init \
- 	kldconfig \
-@@ -33,36 +18,23 @@
+ 	reroot_seed \
+ 	.WAIT \
+@@ -35,36 +20,23 @@
  	ldconfig \
  	md5 \
  	mdconfig \
@@ -67,7 +67,7 @@ diff -Naur src.orig/sbin/Makefile src/sbin/Makefile
  	umount
  
  .if ${MK_INET} != "no" || ${MK_INET6} != "no"
-@@ -76,10 +48,8 @@
+@@ -78,10 +50,8 @@
  SUBDIR.${MK_IPFILTER}+=	ipf
  SUBDIR.${MK_IPFW}+=	ipfw
  SUBDIR.${MK_IPFW}+=	natd

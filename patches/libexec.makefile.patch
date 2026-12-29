@@ -1,6 +1,6 @@
-diff -Naur src.orig/libexec/Makefile src/libexec/Makefile
---- src.orig/libexec/Makefile	2026-06-12 10:36:43.000000000 +0400
-+++ src/libexec/Makefile	2026-06-14 21:59:50.850206000 +0400
+diff -Naur src/.zfs/snapshot/ref/libexec/Makefile src/libexec/Makefile
+--- src/.zfs/snapshot/ref/libexec/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/libexec/Makefile	2026-12-20 11:40:07.920608000 +0400
 @@ -16,16 +16,9 @@
  	${_phttpget} \
  	${_pppoed} \

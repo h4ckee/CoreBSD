@@ -1,7 +1,7 @@
-diff -Naur src.orig/share/man/Makefile src/share/man/Makefile
---- src.orig/share/man/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/share/man/Makefile	2025-05-14 15:24:48.897163000 +0300
-@@ -3,7 +3,7 @@
+diff -Naur src/.zfs/snapshot/ref/share/man/Makefile src/share/man/Makefile
+--- src/.zfs/snapshot/ref/share/man/Makefile	2026-12-11 09:52:55.000000000 +0400
++++ src/share/man/Makefile	2026-12-20 11:49:45.482427000 +0400
+@@ -1,7 +1,7 @@
  .include <src.opts.mk>
  
  # XXX MISSING:	man3f

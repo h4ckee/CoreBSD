@@ -1,6 +1,6 @@
-diff -Naur src.orig/share/i18n/csmapper/CP/Makefile src/share/i18n/csmapper/CP/Makefile
---- src.orig/share/i18n/csmapper/CP/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/share/i18n/csmapper/CP/Makefile	2025-06-07 14:42:34.448960000 +0300
+diff -Naur src/.zfs/snapshot/ref/share/i18n/csmapper/CP/Makefile src/share/i18n/csmapper/CP/Makefile
+--- src/.zfs/snapshot/ref/share/i18n/csmapper/CP/Makefile	2026-12-11 09:52:55.000000000 +0400
++++ src/share/i18n/csmapper/CP/Makefile	2026-12-20 11:46:45.289907000 +0400
 @@ -14,7 +14,6 @@
  		printf '%-32s%-16s%s\n' UCS/CP$$i \
  		    mapper_std CP/UCS%CP$$f'.mps';\

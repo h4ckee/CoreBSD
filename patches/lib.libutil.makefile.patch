@@ -1,6 +1,6 @@
-diff -Naur src.orig/lib/libutil/Makefile src/lib/libutil/Makefile
---- src.orig/lib/libutil/Makefile	2025-11-28 04:15:53.000000000 +0400
-+++ src/lib/libutil/Makefile	2025-12-26 16:52:53.989269000 +0400
+diff -Naur src/.zfs/snapshot/ref/lib/libutil/Makefile src/lib/libutil/Makefile
+--- src/.zfs/snapshot/ref/lib/libutil/Makefile	2026-12-11 09:52:46.000000000 +0400
++++ src/lib/libutil/Makefile	2026-12-20 11:38:03.279469000 +0400
 @@ -32,122 +32,6 @@
  VERSION_DEF=	${SRCTOP}/lib/libc/Versions.def
  SYMBOL_MAPS=	${.CURDIR}/Symbol.map

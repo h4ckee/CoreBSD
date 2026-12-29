@@ -1,7 +1,7 @@
-diff -Naur src.orig/usr.sbin/wpa/Makefile src/usr.sbin/wpa/Makefile
---- src.orig/usr.sbin/wpa/Makefile	2024-11-29 03:03:49.000000000 +0300
-+++ src/usr.sbin/wpa/Makefile	2025-06-05 18:39:16.571845000 +0300
-@@ -2,9 +2,7 @@
+diff -Naur src/.zfs/snapshot/ref/usr.sbin/wpa/Makefile src/usr.sbin/wpa/Makefile
+--- src/.zfs/snapshot/ref/usr.sbin/wpa/Makefile	2026-12-11 09:53:35.000000000 +0400
++++ src/usr.sbin/wpa/Makefile	2026-12-20 12:08:14.680576000 +0400
+@@ -1,9 +1,7 @@
  SUBDIR=	src .WAIT \
  	wpa_supplicant \
  	wpa_cli \

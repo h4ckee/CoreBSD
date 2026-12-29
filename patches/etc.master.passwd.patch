@@ -1,6 +1,6 @@
-diff -Naur src.orig/etc/master.passwd src/etc/master.passwd
---- src.orig/etc/master.passwd	2025-06-06 00:04:20.000000000 +0000
-+++ src/etc/master.passwd	2025-07-16 14:16:11.032533000 +0000
+diff -Naur src/.zfs/snapshot/ref/etc/master.passwd src/etc/master.passwd
+--- src/.zfs/snapshot/ref/etc/master.passwd	2026-12-11 09:52:38.000000000 +0400
++++ src/etc/master.passwd	2026-12-20 11:28:40.873237000 +0400
 @@ -5,23 +5,8 @@
  bin:*:3:7::0:0:Binaries Commands and Source:/:/usr/sbin/nologin
  tty:*:4:65533::0:0:Tty Sandbox:/:/usr/sbin/nologin

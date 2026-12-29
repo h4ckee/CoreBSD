@@ -1,7 +1,7 @@
-diff -Naur src.orig/share/man/man4/Makefile src/share/man/man4/Makefile
---- src.orig/share/man/man4/Makefile	2026-06-12 10:36:43.000000000 +0400
-+++ src/share/man/man4/Makefile	2026-06-17 17:13:04.314974000 +0400
-@@ -66,8 +66,6 @@
+diff -Naur src/.zfs/snapshot/ref/share/man/man4/Makefile src/share/man/man4/Makefile
+--- src/.zfs/snapshot/ref/share/man/man4/Makefile	2026-12-11 09:52:55.000000000 +0400
++++ src/share/man/man4/Makefile	2026-12-20 11:50:08.632581000 +0400
+@@ -67,8 +67,6 @@
  	atp.4 \
  	${_atrtc.4} \
  	${_attimer.4} \
@@ -10,7 +10,7 @@ diff -Naur src.orig/share/man/man4/Makefile src/share/man/man4/Makefile
  	aue.4 \
  	${_aw_gpio.4} \
  	${_aw_mmc.4} \
-@@ -171,7 +169,6 @@
+@@ -172,7 +170,6 @@
  	fdt_pinctrl.4 \
  	fdtbus.4 \
  	ffclock.4 \
@@ -18,7 +18,7 @@ diff -Naur src.orig/share/man/man4/Makefile src/share/man/man4/Makefile
  	filemon.4 \
  	firewire.4 \
  	${_ftgpio.4} \
-@@ -312,23 +309,6 @@
+@@ -314,23 +311,6 @@
  	lpbb.4 \
  	lpt.4 \
  	ltc430x.4 \
@@ -42,7 +42,7 @@ diff -Naur src.orig/share/man/man4/Makefile src/share/man/man4/Makefile
  	malo.4 \
  	max44009.4 \
  	md.4 \
-@@ -717,7 +697,6 @@
+@@ -730,7 +710,6 @@
  MLINKS+=fd.4 stderr.4 \
  	fd.4 stdin.4 \
  	fd.4 stdout.4
@@ -50,7 +50,7 @@ diff -Naur src.orig/share/man/man4/Makefile src/share/man/man4/Makefile
  MLINKS+=fdt.4 FDT.4
  MLINKS+=firewire.4 ieee1394.4
  MLINKS+=fwe.4 if_fwe.4
-@@ -1003,7 +982,7 @@
+@@ -1020,7 +999,7 @@
  _ccd.4=		ccd.4
  .endif
  
@@ -58,4 +58,4 @@ diff -Naur src.orig/share/man/man4/Makefile src/share/man/man4/Makefile
 +.if ${MK_DTRACE} != "no"
  _dtrace_provs=	dtrace_audit.4 \
  		dtrace_callout_execute.4 \
- 		dtrace_dtrace.4 \
+ 		dtrace_dtmalloc.4 \

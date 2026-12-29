@@ -21,7 +21,7 @@ options		CD9660_ICONV
 options		GEOM_LABEL
 options		SCSI_NO_SENSE_STRINGS
 options		SCSI_NO_OP_STRINGS
-options		SCSI_DELAY=1000
+options		SCSI_DELAY=0
 options		SYSVSHM
 options		SYSVMSG
 options		SYSVSEM
@@ -49,7 +49,6 @@ device		xdr
 device		cpufreq
 device		coretemp
 device		acpi
-# device	smbios
 options		IOMMU
 device		pci
 device		ahci
@@ -61,7 +60,6 @@ device		atkbdc
 device		atkbd
 device		kbdmux
 device		vt
-device		vt_vga
 device		vt_vbefb
 device		agp
 device		iflib
@@ -81,6 +79,7 @@ device		netmap
 options		EVDEV_SUPPORT
 device		evdev
 device		uinput
+options		USB_DEBUG
 device		ehci
 device		usb
 device		hkbd

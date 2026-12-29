@@ -1,6 +1,6 @@
-diff -Naur src.orig/share/msgdef_unicode/Makefile src/share/msgdef_unicode/Makefile
---- src.orig/share/msgdef_unicode/Makefile	2024-11-29 03:03:43.000000000 +0300
-+++ src/share/msgdef_unicode/Makefile	2025-06-08 17:54:17.222906000 +0300
+diff -Naur src/.zfs/snapshot/ref/share/msgdef_unicode/Makefile src/share/msgdef_unicode/Makefile
+--- src/.zfs/snapshot/ref/share/msgdef_unicode/Makefile	2026-12-11 09:52:56.000000000 +0400
++++ src/share/msgdef_unicode/Makefile	2026-12-20 11:52:58.383042000 +0400
 @@ -9,89 +9,8 @@
  .src.out:
  	grep -v -E '^(#$$|#[ ])' < ${.IMPSRC} > ${.TARGET}

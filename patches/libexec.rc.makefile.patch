@@ -1,6 +1,6 @@
-diff -Naur src.orig/libexec/rc/Makefile src/libexec/rc/Makefile
---- src.orig/libexec/rc/Makefile	2025-11-28 04:15:53.000000000 +0400
-+++ src/libexec/rc/Makefile	2025-12-26 18:03:29.138442000 +0400
+diff -Naur src/.zfs/snapshot/ref/libexec/rc/Makefile src/libexec/rc/Makefile
+--- src/.zfs/snapshot/ref/libexec/rc/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/libexec/rc/Makefile	2026-12-20 11:40:47.434876000 +0400
 @@ -1,27 +1,18 @@
  .include <src.opts.mk>
  

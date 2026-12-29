@@ -1,6 +1,6 @@
-diff -Naur src.orig/share/i18n/csmapper/Makefile src/share/i18n/csmapper/Makefile
---- src.orig/share/i18n/csmapper/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/share/i18n/csmapper/Makefile	2025-06-07 16:31:20.136590000 +0300
+diff -Naur src/.zfs/snapshot/ref/share/i18n/csmapper/Makefile src/share/i18n/csmapper/Makefile
+--- src/.zfs/snapshot/ref/share/i18n/csmapper/Makefile	2026-12-11 09:52:55.000000000 +0400
++++ src/share/i18n/csmapper/Makefile	2026-12-20 11:47:34.007700000 +0400
 @@ -2,8 +2,7 @@
  
  FILESDIR= ${CSMAPPERDIR}

@@ -1,6 +1,6 @@
-diff -Naur src.orig/lib/libpam/Makefile src/lib/libpam/Makefile
---- src.orig/lib/libpam/Makefile	2024-11-29 03:03:42.000000000 +0300
-+++ src/lib/libpam/Makefile	2025-06-04 12:23:10.931751000 +0300
+diff -Naur src/.zfs/snapshot/ref/lib/libpam/Makefile src/lib/libpam/Makefile
+--- src/.zfs/snapshot/ref/lib/libpam/Makefile	2026-12-11 09:52:40.000000000 +0400
++++ src/lib/libpam/Makefile	2026-12-20 11:36:47.481983000 +0400
 @@ -26,8 +26,6 @@
  # The modules link in libpam.  They build the static modules as well.
  SUBDIR+=	libpam modules pam.d

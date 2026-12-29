@@ -4,7 +4,7 @@
 #
 
 command=devd
-flags=-q
+flags=-nq
 pidfile=$(sed -rn '/pid-file/s/.+\"(.+)\";/\1/p' /etc/devd.conf)
 
 case "$1" in

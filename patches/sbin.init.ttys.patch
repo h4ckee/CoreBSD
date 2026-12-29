@@ -1,7 +1,7 @@
-diff -Naur src.orig/sbin/init/ttys src/sbin/init/ttys
---- src.orig/sbin/init/ttys	2025-06-05 20:04:20.000000000 -0400
-+++ src/sbin/init/ttys	2025-09-07 03:44:22.573417000 -0400
-@@ -33,10 +33,10 @@
+diff -Naur src/.zfs/snapshot/ref/sbin/init/ttys src/sbin/init/ttys
+--- src/.zfs/snapshot/ref/sbin/init/ttys	2026-12-11 09:52:47.000000000 +0400
++++ src/sbin/init/ttys	2026-12-20 11:43:13.047047000 +0400
+@@ -30,10 +30,10 @@
  ttyv1	"/usr/libexec/getty Pc"		xterm	onifexists secure
  ttyv2	"/usr/libexec/getty Pc"		xterm	onifexists secure
  ttyv3	"/usr/libexec/getty Pc"		xterm	onifexists secure

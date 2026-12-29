@@ -1,7 +1,7 @@
-diff -Naur src.orig/sys/kern/subr_terminal.c src/sys/kern/subr_terminal.c
---- src.orig/sys/kern/subr_terminal.c	2025-06-06 03:04:25.000000000 +0300
-+++ src/sys/kern/subr_terminal.c	2025-06-12 14:41:32.892036000 +0300
-@@ -369,6 +369,23 @@
+diff -Naur src/.zfs/snapshot/ref/sys/kern/subr_terminal.c src/sys/kern/subr_terminal.c
+--- src/.zfs/snapshot/ref/sys/kern/subr_terminal.c	2026-12-11 09:53:28.000000000 +0400
++++ src/sys/kern/subr_terminal.c	2026-12-20 12:00:33.333958000 +0400
+@@ -367,6 +367,23 @@
  }
  
  void

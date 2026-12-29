@@ -1,6 +1,6 @@
-diff -Naur src.orig/sys/Makefile src/sys/Makefile
---- src.orig/sys/Makefile	2025-11-28 04:15:54.000000000 +0400
-+++ src/sys/Makefile	2025-12-28 14:45:30.938204000 +0400
+diff -Naur src/.zfs/snapshot/ref/sys/Makefile src/sys/Makefile
+--- src/.zfs/snapshot/ref/sys/Makefile	2026-12-11 09:52:57.000000000 +0400
++++ src/sys/Makefile	2026-12-20 12:00:53.305475000 +0400
 @@ -1,9 +1,7 @@
  # Directories to include in cscope name file and TAGS.
 -CSCOPEDIRS=	bsm cam cddl compat conf contrib crypto ddb dev fs gdb \

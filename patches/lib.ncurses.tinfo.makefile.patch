@@ -1,7 +1,7 @@
-diff -Naur src.orig/lib/ncurses/tinfo/Makefile src/lib/ncurses/tinfo/Makefile
---- src.orig/lib/ncurses/tinfo/Makefile	2025-06-06 00:04:20.000000000 +0000
-+++ src/lib/ncurses/tinfo/Makefile	2025-08-10 16:12:17.903879000 +0000
-@@ -235,7 +235,7 @@
+diff -Naur src/.zfs/snapshot/ref/lib/ncurses/tinfo/Makefile src/lib/ncurses/tinfo/Makefile
+--- src/.zfs/snapshot/ref/lib/ncurses/tinfo/Makefile	2026-12-11 09:52:47.000000000 +0400
++++ src/lib/ncurses/tinfo/Makefile	2026-12-20 11:38:48.509369000 +0400
+@@ -224,7 +224,7 @@
  	    ${NCURSES_DIR}/include/Caps ${NCURSES_DIR}/include/Caps-ncurses > comp_captab.c
  
  fallback.c: MKfallback.sh

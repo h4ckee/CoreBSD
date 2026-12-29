@@ -1,6 +1,6 @@
-diff -Naur src.orig/contrib/mksh/Build.sh src/contrib/mksh/Build.sh
---- src.orig/contrib/mksh/Build.sh	2026-01-08 19:01:08.645656000 +0400
-+++ src/contrib/mksh/Build.sh	2026-01-11 14:52:12.327577000 +0400
+diff -Naur src/.zfs/snapshot/ref/contrib/mksh/Build.sh src/contrib/mksh/Build.sh
+--- src/.zfs/snapshot/ref/contrib/mksh/Build.sh	2020-09-05 01:02:04.000000000 +0400
++++ src/contrib/mksh/Build.sh	2026-12-23 18:11:36.294783000 +0400
 @@ -26,6 +26,11 @@
  #
  # Used environment documentation is at the end of this file.
@@ -13,9 +13,9 @@ diff -Naur src.orig/contrib/mksh/Build.sh src/contrib/mksh/Build.sh
  LC_ALL=C; LANGUAGE=C
  export LC_ALL; unset LANGUAGE
  
-diff -Naur src.orig/contrib/mksh/histrap.c src/contrib/mksh/histrap.c
---- src.orig/contrib/mksh/histrap.c	2026-01-08 19:01:08.651502000 +0400
-+++ src/contrib/mksh/histrap.c	2026-01-11 14:52:12.329634000 +0400
+diff -Naur src/.zfs/snapshot/ref/contrib/mksh/histrap.c src/contrib/mksh/histrap.c
+--- src/.zfs/snapshot/ref/contrib/mksh/histrap.c	2020-10-02 02:53:47.000000000 +0400
++++ src/contrib/mksh/histrap.c	2026-12-23 18:11:36.295673000 +0400
 @@ -1106,7 +1106,7 @@
  #if HAVE_SYS_SIGLIST
  		sigtraps[i].mess = sys_siglist[i];
@@ -25,9 +25,9 @@ diff -Naur src.orig/contrib/mksh/histrap.c src/contrib/mksh/histrap.c
  #else
  		sigtraps[i].mess = NULL;
  #endif
-diff -Naur src.orig/contrib/mksh/signames.inc src/contrib/mksh/signames.inc
---- src.orig/contrib/mksh/signames.inc	1970-01-01 04:00:00.000000000 +0400
-+++ src/contrib/mksh/signames.inc	2026-01-11 14:44:22.288568000 +0400
+diff -Naur src/.zfs/snapshot/ref/contrib/mksh/signames.inc src/contrib/mksh/signames.inc
+--- src/.zfs/snapshot/ref/contrib/mksh/signames.inc	1970-01-01 04:00:00.000000000 +0400
++++ src/contrib/mksh/signames.inc	2026-12-23 18:12:04.208570000 +0400
 @@ -0,0 +1,31 @@
 +		{ "ABRT", 6 },
 +		{ "FPE", 8 },

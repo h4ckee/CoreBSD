@@ -1,7 +1,7 @@
-diff -Naur src.orig/sys/conf/kmod.mk src/sys/conf/kmod.mk
---- src.orig/sys/conf/kmod.mk	2025-06-06 00:04:21.000000000 +0000
-+++ src/sys/conf/kmod.mk	2025-07-01 07:57:41.848590000 +0000
-@@ -162,7 +162,7 @@
+diff -Naur src/.zfs/snapshot/ref/sys/conf/kmod.mk src/sys/conf/kmod.mk
+--- src/.zfs/snapshot/ref/sys/conf/kmod.mk	2026-12-11 09:52:58.000000000 +0400
++++ src/sys/conf/kmod.mk	2026-12-20 11:59:13.095238000 +0400
+@@ -163,7 +163,7 @@
  CFLAGS+=	${DEBUG_FLAGS}
  .if ${MACHINE_CPUARCH} == aarch64 || ${MACHINE_CPUARCH} == amd64 || \
      ${MACHINE_CPUARCH} == riscv
